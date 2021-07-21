@@ -27,9 +27,12 @@ For example, I think that ultimately, Extreme Programming has mushroomed in use 
 
 This type of situation goes on every day—marketing, or management, or external customers, internal customers, and, yes, even developers—don’t want to make hard trade-off decisions, so they impose irrational demands through the imposition of corporate power structures. This isn’t merely a software development problem, it runs throughout Dilbertesque organizations.
 
+这种情况每天都在发生——营销、管理、外部客户、内部客户，是的，甚至是开发人员都不想做出艰难的权衡决定，因此，他们通过实施公司权力结构来强加非理性的要求。这不仅仅是一个软件开发问题，它贯穿了Dilbertesque组织。
 
 
 In order to succeed in the new economy, to move aggressively into the era of e-business, e-commerce, and the web, companies have to rid themselves of their Dilbert manifestations of make-work and arcane policies. This freedom from the inanities of corporate life attracts proponents of Agile Methodologies, and scares the begeebers (you can’t use the word ‘shit’ in a professional paper) out of traditionalists. Quite frankly, the Agile approaches scare corporate bureaucrats— at least those that are happy pushing process for process’ sake versus trying to do the best for the "customer" and deliver something timely and tangible and "as promised"—because they run out of places to hide.
+
+为了在新经济中取得成功，为了积极地进入电子商务、电子商务和网络时代，公司必须摆脱他们Dilbert式的制造工作和晦涩难懂的政策。这种从公司生活的空虚中解脱出来的自由吸引了敏捷方法论的支持者，并把那些“乞丐”(你不能在专业论文中使用“屎”这个词)从传统主义者中吓了出来。坦率地说，敏捷方法吓到了公司官僚们——至少是那些乐于为过程而推进过程的人，而不是那些试图为“客户”做最好的事，并按照“承诺的那样”及时、切实地交付东西的人——因为他们无处可藏。
 
 The Agile movement is not anti-methodology, in fact, many of us want to restore credibility to the word methodology. We want to restore a balance. We embrace modeling, but not in order to file some diagram in a dusty corporate repository. We embrace documentation, but not hundreds of pages of never-maintained and rarely-used tomes. We plan, but recognize the limits of planning in a turbulent environment. Those who would brand proponents of XP or SCRUM or any of the other Agile Methodologies as "hackers" are ignorant of both the methodologies and the original definition of the term hacker.
 
