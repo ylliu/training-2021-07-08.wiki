@@ -2,13 +2,22 @@
 
 On February 11-13, 2001, at The Lodge at Snowbird ski resort in the Wasatch mountains of Utah, seventeen people met to talk, ski, relax, and try to find common ground—and of course, to eat. What emerged was the Agile ‘Software Development’ Manifesto. Representatives from Extreme Programming, SCRUM, DSDM, Adaptive Software Development, Crystal, Feature-Driven Development, Pragmatic Programming, and others sympathetic to the need for an alternative to documentation driven, heavyweight software development processes convened.
 
+2001年2月11日至13日，在犹他州瓦萨奇山脉的雪鸟滑雪场的旅馆里，17个人聚在一起聊天、滑雪、放松，试图找到共同点——当然，还有吃饭。于是出现了敏捷“软件开发”宣言。来自极限编程、SCRUM、DSDM、自适应软件开发、Crystal、特性驱动开发、实用编程以及其他有感于要替代文档驱动、重量级软件开发过程的代表们召开了会议。
+
 Now, a bigger gathering of organizational anarchists would be hard to find, so what emerged from this meeting was symbolic—a Manifesto for Agile Software Development—signed by all participants. The only concern with the term agile came from Martin Fowler (a Brit for those who don’t know him) who allowed that most Americans didn’t know how to pronounce the word ‘agile’.
+
+现在，一个更大的无政府主义者的集会是很难找到的，所以这次会议的产物是具有象征性的——敏捷软件开发宣言——所有参与者都签署了。关于“敏捷”这个词的唯一担忧来自Martin Fowler(一个英国人，对于那些不认识他的人来说)，他允许大多数美国人不知道如何发音“敏捷”这个词。
 
 Alistair Cockburn’s initial concerns reflected the early thoughts of many participants. "I personally didn't expect that this particular group of agilites to ever agree on anything substantive." But his post-meeting feelings were also shared, "Speaking for myself, I am delighted by the final phrasing [of the Manifesto]. I was surprised that the others appeared equally delighted by the final phrasing. So we did agree on something substantive."
 
+Alistair Cockburn最初的担忧反映了许多参与者的早期想法。“我个人并不指望这群敏捷人士会在任何实质性问题上达成一致。”但大家也分享了他会后的感受:“就我个人而言，我对《宣言》的最后措辞感到高兴。令我惊讶的是，其他人似乎也对最后的措辞感到高兴。所以我们确实在一些实质性的问题上达成了一致。”
+
 Naming ourselves "The Agile Alliance," this group of independent thinkers about software development, and sometimes competitors to each other, agreed on the Manifesto for Agile Software Development displayed on the title page of this web site.
 
+我们将自己命名为“敏捷联盟”，这群软件开发方面的独立思想者，有时也相互竞争，但同意在网站标题页上显示的敏捷软件开发宣言。
+
 But while the Manifesto provides some specific ideas, there is a deeper theme that drives many, but not all, to be sure, members of the alliance. At the close of the two-day meeting, Bob Martin joked that he was about to make a "mushy" statement. But while tinged with humor, few disagreed with Bob’s sentiments—that we all felt privileged to work with a group of people who held a set of compatible values, a set of values based on trust and respect for each other and promoting organizational models based on people, collaboration, and building the types of organizational communities in which we would want to work. At the core, I believe Agile Methodologists are really about "mushy" stuff—about delivering good products to customers by operating in an environment that does more than talk about "people as our most important asset" but actually "acts" as if people were the most important, and lose the word "asset". So in the final analysis, the meteoric rise of interest in—and sometimes tremendous criticism of—Agile Methodologies is about the mushy stuff of values and culture.
+但是，尽管宣言提供了一些具体的想法，但有一个更深层次的主题驱动着许多(但不是所有)联盟成员。在为期两天的会议结束时，鲍勃•马丁(Bob Martin)开玩笑说，他即将发表一个“糊里糊涂”的声明。但是，尽管略带幽默，很少有人不同意鲍勃的观点——我们都感到很荣幸能与一群拥有一致价值观的人一起工作，一套建立在相互信任和尊重基础上的价值观，促进以人、协作为基础的组织模式，以及构建我们希望工作的组织社区类型。我相信敏捷方法论的核心是关于“糊里糊涂”的东西——关于通过在一个不仅仅谈论“人是我们最重要的资产”，而是实际上把“人”当作最重要的资产来“行动”的环境中运行，向客户交付好的产品，而忽略了“资产”这个词。因此，归根结底，人们对敏捷方法论的兴趣的迅速上升——有时是巨大的批评——与价值观和文化有关。
 
 For example, I think that ultimately, Extreme Programming has mushroomed in use and interest, not because of pair-programming or refactoring, but because, taken as a whole, the practices define a developer community freed from the baggage of Dilbertesque corporations. Kent Beck tells the story of an early job in which he estimated a programming effort of six weeks for two people. After his manager reassigned the other programmer at the beginning of the project, he completed the project in twelve weeks—and felt terrible about himself! The boss—of course—harangued Kent about how slow he was throughout the second six weeks. Kent, somewhat despondent because he was such a "failure" as a programmer, finally realized that his original estimate of 6 weeks was extremely accurate—for 2 people—and that his "failure" was really the manager’s failure , indeed, the failure of the standard "fixed" process mindset that so frequently plagues our industry.
 
