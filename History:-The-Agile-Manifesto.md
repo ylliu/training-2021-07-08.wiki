@@ -36,9 +36,15 @@ In order to succeed in the new economy, to move aggressively into the era of e-b
 
 The Agile movement is not anti-methodology, in fact, many of us want to restore credibility to the word methodology. We want to restore a balance. We embrace modeling, but not in order to file some diagram in a dusty corporate repository. We embrace documentation, but not hundreds of pages of never-maintained and rarely-used tomes. We plan, but recognize the limits of planning in a turbulent environment. Those who would brand proponents of XP or SCRUM or any of the other Agile Methodologies as "hackers" are ignorant of both the methodologies and the original definition of the term hacker.
 
+敏捷运动并不是反方法论的，事实上，我们中的许多人都想恢复方法论这个词的可信度。我们想要恢复平衡。我们接受建模，但不是为了将一些图归档到公司存储库中。我们喜欢文档，但不喜欢数百页从未维护过和很少使用的大部头。我们计划，但认识到在动荡的环境中计划的局限性。那些将XP或SCRUM或任何其他敏捷方法的支持者称为“黑客”的人，既不了解这些方法，也不了解黑客这个术语的最初定义。
+
 The meeting at Snowbird was incubated at an earlier get together of Extreme Programming proponents, and a few "outsiders," organized by Kent Beck at the Rogue River Lodge in Oregon in the spring of 2000. At the Rogue River meeting attendees voiced support for a variety of "Light" methodologies, but nothing formal occurred. During 2000 a number of articles were written that referenced the category of "Light" or "Lightweight" processes. A number these articles referred to "Light methodologies, such as Extreme Programming, Adaptive Software Development, Crystal, and SCRUM". In conversations, no one really liked the moniker "Light", but it seemed to stick for the time being.
 
+Snowbird的会议是由 Kent Beck 于2000年春天在俄勒冈州的Rogue River Lodge组织的一场早期的极限编程支持者和一些“局外人”的聚会所孕育的。在Rogue River会议上，与会者表示支持各种“轻”方法，但没有正式的发生。在2000年期间，许多文章引用了“轻”或“轻量级”过程。这些文章中有许多提到“轻量级方法，如极限编程、适应性软件开发、Crystal和SCRUM”。在交谈中，没有人真的喜欢“轻”这个绰号，但它似乎暂时保留了下来。
+
 In September 2000, Bob Martin from Object Mentor in Chicago, started the next meeting ball rolling with an email; "I'd like to convene a small (two day) conference in the January to February 2001 timeframe here in Chicago. The purpose of this conference is to get all the lightweight method leaders in one room. All of you are invited; and I'd be interested to know who else I should approach." Bob set up a Wiki site and the discussions raged.
+
+2000年9月，芝加哥Object Mentor公司的Bob Martin用一封电子邮件开始了下一次会议;“我想在2001年1月至2月在芝加哥召开一个小型会议(为期两天)。这次会议的目的是让所有轻量级方法的领导者聚在一个房间里。所有人都被邀请;我很想知道我还应该找谁。”鲍勃建立了一个维基网站，讨论激烈起来。
 
 Early on, Alistair Cockburn weighed in with an epistle that identified the general disgruntlement with the word ‘Light’: "I don't mind the methodology being called light in weight, but I'm not sure I want to be referred to as a lightweight attending a lightweight methodologists meeting. It somehow sounds like a bunch of skinny, feebleminded lightweight people trying to remember what day it is."
 
