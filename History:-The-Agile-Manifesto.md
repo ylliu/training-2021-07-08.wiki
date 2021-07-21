@@ -48,11 +48,19 @@ In September 2000, Bob Martin from Object Mentor in Chicago, started the next me
 
 Early on, Alistair Cockburn weighed in with an epistle that identified the general disgruntlement with the word ‘Light’: "I don't mind the methodology being called light in weight, but I'm not sure I want to be referred to as a lightweight attending a lightweight methodologists meeting. It somehow sounds like a bunch of skinny, feebleminded lightweight people trying to remember what day it is."
 
+早前，Alistair Cockburn在一封信中指出了人们对“轻”这个词的普遍不满:“我不介意被称为轻量级的方法，但是我不确定我想被称为参加轻量级方法论会议的轻量级人员。。听起来就像是一群瘦骨嶙峋、弱智无力、无足轻重的人在努力记住今天是什么日子。”
+
 The fiercest debate was over location! There was serious concern about Chicago in wintertime—cold and nothing fun to do; Snowbird, Utah—cold, but fun things to do, at least for those who ski on their heads like Martin Fowler tried on day one; and Anguilla in the Caribbean—warm and fun, but time consuming to get to. In the end, Snowbird and skiing won out; however, a few people—like Ron Jeffries—want a warmer place next time.
+
+最激烈的争论是关于地点的!芝加哥冬天太冷了，又无趣可做，真是令人忧心忡忡。犹他州的Snowbird——寒冷，但有有趣的事情可做，至少对那些像马丁·福勒在第一天尝试用头顶滑雪的人来说;还有加勒比海的安圭拉岛——温暖而有趣，但是去那里很费时间。最后，雪鸟和滑雪胜出了;然而，一些人——比如罗恩·杰弗里斯——希望下次能有一个更温暖的地方。
+
 
 We hope that our work together as the Agile Alliance helps others in our profession to think about software development, methodologies, and organizations, in new– more agile – ways. If so, we’ve accomplished our goals.
 
+我们希望我们作为敏捷联盟的合作能够帮助其他同行以新的、更敏捷的方式来思考软件开发、方法和组织。如果是这样，我们就完成了我们的目标。
+
 Jim Highsmith, for the Agile Alliance
+
 
 ©2001 Jim Highsmith
 
